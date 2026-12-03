@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Ruturaj Bhandari | Full Stack &amp; MERN Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ruturaj Bhandari — Software Developer with 1+ years of experience building scalable MERN stack applications, enterprise admin dashboards, RESTful APIs, and real-time systems using React.js, Node.js, Express.js, and MongoDB."
+    />
+    <meta
+      name="keywords"
+      content="Ruturaj Bhandari, Full Stack Developer, MERN Stack Developer, Software Developer, React.js, Node.js, Express.js, MongoDB, Redux Toolkit, RTK Query, Ant Design, Tailwind CSS"
+    />
+    <meta name="author" content="Ruturaj Bhandari" />
+    <meta name="theme-color" content="#060A13" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ruturaj Bhandari | Full Stack &amp; MERN Stack Developer" />
+    <meta
+      property="og:description"
+      content="Software Developer at SoftGrid Info Pvt. Ltd. building production MERN stack applications, enterprise dashboards, REST APIs, and real-time systems."
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ruturaj Bhandari | Full Stack &amp; MERN Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full Stack Software Developer specializing in React.js, Node.js, Express.js, MongoDB, Redux Toolkit, and Ant Design."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('rb-portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

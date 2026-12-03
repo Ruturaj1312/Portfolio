@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="dark"] {
+  --bg-primary: #060a13;
+  --bg-secondary: #0b1120;
+  --bg-elevated: #0f172a;
+  --bg-surface: rgba(15, 23, 42, 0.72);
+  --bg-glass: rgba(9, 14, 27, 0.78);
+  --bg-chip: rgba(59, 130, 246, 0.1);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.24);
+  --border-accent: rgba(59, 130, 246, 0.38);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent-primary: #3b82f6;
+  --accent-primary-hover: #60a5fa;
+  --accent-secondary: #06b6d4;
+  --accent-glow: rgba(59, 130, 246, 0.18);
+  --grid-line: rgba(148, 163, 184, 0.05);
+  --shadow-card: 0 20px 50px -24px rgba(2, 6, 23, 0.85);
+  --shadow-glow: 0 0 40px -12px rgba(59, 130, 246, 0.35);
+}
+
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-surface: rgba(255, 255, 255, 0.88);
+  --bg-glass: rgba(248, 250, 252, 0.86);
+  --bg-chip: rgba(37, 99, 235, 0.08);
+  --border-subtle: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --border-accent: rgba(37, 99, 235, 0.32);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-primary: #2563eb;
+  --accent-primary-hover: #1d4ed8;
+  --accent-secondary: #0284c7;
+  --accent-glow: rgba(37, 99, 235, 0.12);
+  --grid-line: rgba(15, 23, 42, 0.045);
+  --shadow-card: 0 18px 40px -24px rgba(15, 23, 42, 0.14);
+  --shadow-glow: 0 0 36px -14px rgba(37, 99, 235, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Subtle engineering grid background */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Glass surface */
+.surface-glass {
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+}
+
+.surface-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.surface-card:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-card), var(--shadow-glow);
+}
+
+.text-gradient-accent {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom Ant Design refinements */
+.portfolio-antd-modal .ant-modal-content {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 20px !important;
+  padding: 0 !important;
+  overflow: hidden;
+  box-shadow: 0 28px 80px -20px rgba(2, 6, 23, 0.75) !important;
+}
+
+.portfolio-antd-modal .ant-modal-close {
+  top: 18px !important;
+  right: 18px !important;
+  color: var(--text-secondary) !important;
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 10px !important;
+  width: 36px !important;
+  height: 36px !important;
+}
+
+.portfolio-antd-modal .ant-modal-close:hover {
+  color: var(--text-primary) !important;
+  border-color: var(--border-accent) !important;
+}
+
+.portfolio-antd-drawer .ant-drawer-content {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-left: 1px solid var(--border-subtle) !important;
+}
+
+.portfolio-antd-drawer .ant-drawer-header {
+  border-bottom: 1px solid var(--border-subtle) !important;
+  background: transparent !important;
+}
+
+.portfolio-antd-tabs .ant-tabs-nav::before {
+  border-bottom-color: var(--border-subtle) !important;
+}
+
+.portfolio-antd-tabs .ant-tabs-tab {
+  color: var(--text-secondary) !important;
+  font-weight: 500;
+}
+
+.portfolio-antd-tabs .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--accent-primary) !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}

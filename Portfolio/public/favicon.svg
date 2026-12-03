@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rbGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#060A13" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#rbGrad)" stroke-opacity="0.45" stroke-width="2" />
+  <path
+    d="M17 44V20h10.5c5.2 0 8.5 2.7 8.5 7.2 0 3.3-1.8 5.6-4.7 6.5L36.8 44h-5.6l-4.8-9.3h-4.6V44H17zm4.8-13.2h5.3c2.6 0 4.1-1.3 4.1-3.4 0-2.1-1.5-3.4-4.1-3.4h-5.3v6.8z"
+    fill="#F1F5F9"
+  />
+  <path
+    d="M40.5 44V20h9.2c4.4 0 7.1 2.1 7.1 5.7 0 2.3-1.3 4.1-3.3 4.9 2.5.7 4 2.7 4 5.4 0 4.1-3 6.6-7.6 6.6l-9.4 1.4zm4.7-14h4c2 0 3.1-.9 3.1-2.5 0-1.6-1.1-2.5-3.1-2.5h-4v5zm0 9.6h4.4c2.3 0 3.6-1 3.6-2.8 0-1.8-1.3-2.8-3.6-2.8h-4.4v5.6z"
+    fill="url(#rbGrad)"
+  />
+</svg>
